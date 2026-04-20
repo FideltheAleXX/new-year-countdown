@@ -20,7 +20,7 @@ function updateCountDown() {
   const diff = nextYear - currentTime;
 
   if (diff <= 0) {
-    countdown.innerHTML = '<h2>С Новым Годом!</h2>';
+    countdown.innerHTML = '<h2>Happy New Year!</h2>';
     return;
   }
 
